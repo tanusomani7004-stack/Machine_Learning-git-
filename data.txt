@@ -1,1 +1,2 @@
 hello prithvi we are in the prithvi branch 
+jab apn prithvi branch mein hoke switch krenge master mein toh jo file bnai vo delete ho jayegi or jab wapas prithvi branch mein jayenge toh vo wapas aa jayegi or jo file hai vo prithvi branch mein banega
